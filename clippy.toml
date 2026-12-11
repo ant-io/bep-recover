@@ -1,0 +1,10 @@
+doc-valid-idents = [
+  "BackupEmailPro",
+  "XChaCha20",
+  "Poly1305",
+  "Argon2id",
+  "BLAKE3",
+  "Ed25519",
+  "macOS",
+  "..",
+]
